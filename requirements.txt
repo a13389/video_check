@@ -1,0 +1,6 @@
+openai
+pillow
+python-dotenv
+fastapi
+uvicorn
+python-multipart

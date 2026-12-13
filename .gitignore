@@ -1,0 +1,33 @@
+# Local credentials and runtime state
+.env
+.env.*
+!.env.example
+.venv/
+video_check.db
+video_check.db-journal
+video_check.db-shm
+video_check.db-wal
+result.json
+data/event_evidence/
+video_folder/
+
+# Python caches and reports
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Machine-specific tools and operating-system files
+.claude/settings.local.json
+.superpowers/
+.DS_Store
+**/.DS_Store
+docs/superpowers/
